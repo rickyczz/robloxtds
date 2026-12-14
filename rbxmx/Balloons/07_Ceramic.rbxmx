@@ -1,0 +1,86 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Model" referent="RBX73333C1A23574CEA8E7F44D7EAC55BBE">
+		<Properties>
+			<string name="Name">Ceramic</string>
+			<Ref name="PrimaryPart">RBX81535237BF4342EFA5AB39308355F072</Ref>
+		</Properties>
+		<Item class="Part" referent="RBX81535237BF4342EFA5AB39308355F072">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<token name="BottomSurface">0</token>
+				<bool name="CanCollide">false</bool>
+				<bool name="CanTouch">false</bool>
+				<Color3uint8 name="Color3uint8">4289622345</Color3uint8>
+				<token name="Material">272</token>
+				<string name="Name">Body</string>
+				<token name="TopSurface">0</token>
+				<float name="Transparency">0</float>
+				<token name="shape">0</token>
+				<Vector3 name="size">
+					<X>5.05999756</X>
+					<Y>6.38000488</Y>
+					<Z>5.05999756</Z>
+				</Vector3>
+			</Properties>
+		</Item>
+		<Item class="Part" referent="RBX5A92D432A9F9430C8303908015FC19C4">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<token name="BottomSurface">0</token>
+				<bool name="CanCollide">false</bool>
+				<bool name="CanTouch">false</bool>
+				<Color3uint8 name="Color3uint8">4289622345</Color3uint8>
+				<token name="Material">256</token>
+				<string name="Name">Knot</string>
+				<token name="TopSurface">0</token>
+				<float name="Transparency">0</float>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1.21000671</X>
+					<Y>1.32000732</Y>
+					<Z>1.21000671</Z>
+				</Vector3>
+			</Properties>
+		</Item>
+		<Item class="Part" referent="RBXCC99E6359A194DA6816BED566D6443A8">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<token name="BottomSurface">0</token>
+				<bool name="CanCollide">false</bool>
+				<bool name="CanTouch">false</bool>
+				<Color3uint8 name="Color3uint8">4293322991</Color3uint8>
+				<token name="Material">256</token>
+				<string name="Name">String</string>
+				<token name="TopSurface">0</token>
+				<float name="Transparency">0</float>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>0.0700073242</X>
+					<Y>1.5</Y>
+					<Z>0.0700073242</Z>
+				</Vector3>
+			</Properties>
+		</Item>
+		<Item class="Part" referent="RBXCD2B034F59FF46CD8D8EEB482383AB97">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<token name="BottomSurface">0</token>
+				<bool name="CanCollide">false</bool>
+				<bool name="CanTouch">false</bool>
+				<Color3uint8 name="Color3uint8">4294967295</Color3uint8>
+				<token name="Material">256</token>
+				<string name="Name">Shine</string>
+				<token name="TopSurface">0</token>
+				<float name="Transparency">0.280000001</float>
+				<token name="shape">0</token>
+				<Vector3 name="size">
+					<X>1.32000732</X>
+					<Y>1.86999512</Y>
+					<Z>0.264007568</Z>
+				</Vector3>
+			</Properties>
+		</Item>
+	</Item>
+</roblox>

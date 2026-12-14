@@ -1,0 +1,200 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Model" referent="RBX44EB970D18C84637A950F2B0153E8F6B">
+		<Properties>
+			<string name="Name">DDT</string>
+			<Ref name="PrimaryPart">RBX0BD9CF9B29E143CB833F566947243441</Ref>
+		</Properties>
+		<Item class="Part" referent="RBX0BD9CF9B29E143CB833F566947243441">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<token name="BottomSurface">0</token>
+				<bool name="CanCollide">false</bool>
+				<bool name="CanTouch">false</bool>
+				<Color3uint8 name="Color3uint8">4281876550</Color3uint8>
+				<token name="Material">256</token>
+				<string name="Name">Body</string>
+				<token name="TopSurface">0</token>
+				<float name="Transparency">0.159999996</float>
+				<token name="shape">0</token>
+				<Vector3 name="size">
+					<X>3.3999939</X>
+					<Y>3.65499878</Y>
+					<Z>10.8800049</Z>
+				</Vector3>
+			</Properties>
+		</Item>
+		<Item class="Part" referent="RBX650BC1DBCA1044EB916DE9B898BBE277">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<token name="BottomSurface">0</token>
+				<bool name="CanCollide">false</bool>
+				<bool name="CanTouch">false</bool>
+				<Color3uint8 name="Color3uint8">4284378229</Color3uint8>
+				<token name="Material">256</token>
+				<string name="Name">ArmorBelt</string>
+				<token name="TopSurface">0</token>
+				<float name="Transparency">0</float>
+				<token name="shape">0</token>
+				<Vector3 name="size">
+					<X>3.48500061</X>
+					<Y>3.74000549</Y>
+					<Z>0.595001221</Z>
+				</Vector3>
+			</Properties>
+		</Item>
+		<Item class="Part" referent="RBXE9BAB2D7FE5C45F0B2202A1D85D39524">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<token name="BottomSurface">0</token>
+				<bool name="CanCollide">false</bool>
+				<bool name="CanTouch">false</bool>
+				<Color3uint8 name="Color3uint8">4284378229</Color3uint8>
+				<token name="Material">256</token>
+				<string name="Name">ArmorBelt</string>
+				<token name="TopSurface">0</token>
+				<float name="Transparency">0</float>
+				<token name="shape">0</token>
+				<Vector3 name="size">
+					<X>3.48500061</X>
+					<Y>3.74000549</Y>
+					<Z>0.595001221</Z>
+				</Vector3>
+			</Properties>
+		</Item>
+		<Item class="Part" referent="RBX52FBC13DDE3B49A7AFCE9F6F94C25040">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<token name="BottomSurface">0</token>
+				<bool name="CanCollide">false</bool>
+				<bool name="CanTouch">false</bool>
+				<Color3uint8 name="Color3uint8">4279966781</Color3uint8>
+				<token name="Material">256</token>
+				<string name="Name">Fin</string>
+				<token name="TopSurface">0</token>
+				<float name="Transparency">0</float>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1.44500732</X>
+					<Y>0.29750061</Y>
+					<Z>4.08000183</Z>
+				</Vector3>
+			</Properties>
+		</Item>
+		<Item class="Part" referent="RBX627767FDDF9A4336B0F39E5C1B8BB435">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<token name="BottomSurface">0</token>
+				<bool name="CanCollide">false</bool>
+				<bool name="CanTouch">false</bool>
+				<Color3uint8 name="Color3uint8">4279966781</Color3uint8>
+				<token name="Material">256</token>
+				<string name="Name">Fin</string>
+				<token name="TopSurface">0</token>
+				<float name="Transparency">0</float>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1.44500732</X>
+					<Y>0.29750061</Y>
+					<Z>4.08000183</Z>
+				</Vector3>
+			</Properties>
+		</Item>
+		<Item class="Part" referent="RBXD9B8CEF0E4E74713BC2975D857256E4E">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<token name="BottomSurface">0</token>
+				<bool name="CanCollide">false</bool>
+				<bool name="CanTouch">false</bool>
+				<Color3uint8 name="Color3uint8">4279966781</Color3uint8>
+				<token name="Material">256</token>
+				<string name="Name">Gondola</string>
+				<token name="TopSurface">0</token>
+				<float name="Transparency">0</float>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1.69999695</X>
+					<Y>1.10499573</Y>
+					<Z>3.3999939</Z>
+				</Vector3>
+			</Properties>
+		</Item>
+		<Item class="Part" referent="RBX198C0283DCBA42DA898D3349D2F10274">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<token name="BottomSurface">0</token>
+				<bool name="CanCollide">false</bool>
+				<bool name="CanTouch">false</bool>
+				<Color3uint8 name="Color3uint8">4283199827</Color3uint8>
+				<token name="Material">256</token>
+				<string name="Name">CamoStripe</string>
+				<token name="TopSurface">0</token>
+				<float name="Transparency">0</float>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>3.48500061</X>
+					<Y>0.509994507</Y>
+					<Z>4.67500305</Z>
+				</Vector3>
+			</Properties>
+		</Item>
+		<Item class="Part" referent="RBXD0C71A5BA1A442188B3D2C3E8B838A17">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<token name="BottomSurface">0</token>
+				<bool name="CanCollide">false</bool>
+				<bool name="CanTouch">false</bool>
+				<Color3uint8 name="Color3uint8">4280495155</Color3uint8>
+				<token name="Material">256</token>
+				<string name="Name">NoseArmor</string>
+				<token name="TopSurface">0</token>
+				<float name="Transparency">0</float>
+				<token name="shape">0</token>
+				<Vector3 name="size">
+					<X>2.46499634</X>
+					<Y>2.80499268</Y>
+					<Z>3.65499878</Z>
+				</Vector3>
+			</Properties>
+		</Item>
+		<Item class="Part" referent="RBX6DADCE65C47C45AAA2F5D6A0F982B833">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<token name="BottomSurface">0</token>
+				<bool name="CanCollide">false</bool>
+				<bool name="CanTouch">false</bool>
+				<Color3uint8 name="Color3uint8">4286701735</Color3uint8>
+				<token name="Material">288</token>
+				<string name="Name">Scanner</string>
+				<token name="TopSurface">0</token>
+				<float name="Transparency">0</float>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>1.78500366</X>
+					<Y>0.212493896</Y>
+					<Z>0.212493896</Z>
+				</Vector3>
+			</Properties>
+		</Item>
+		<Item class="Part" referent="RBX29B737ACBE7A4497A170F625989C8F28">
+			<Properties>
+				<bool name="Anchored">true</bool>
+				<token name="BottomSurface">0</token>
+				<bool name="CanCollide">false</bool>
+				<bool name="CanTouch">false</bool>
+				<Color3uint8 name="Color3uint8">4282273112</Color3uint8>
+				<token name="Material">256</token>
+				<string name="Name">TailRudder</string>
+				<token name="TopSurface">0</token>
+				<float name="Transparency">0</float>
+				<token name="shape">1</token>
+				<Vector3 name="size">
+					<X>0.29750061</X>
+					<Y>2.55000305</Y>
+					<Z>2.88999939</Z>
+				</Vector3>
+			</Properties>
+		</Item>
+	</Item>
+</roblox>
